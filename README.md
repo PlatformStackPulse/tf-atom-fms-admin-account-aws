@@ -56,7 +56,7 @@ Designate the current account as the FMS administrator (context supplies namespa
 
 ```hcl
 module "fms_admin_account" {
-  source  = "git::https://github.com/PlatformStackPulse/tf-atom-fms-admin-account-aws.git?ref=v1.0.0"
+  source  = "git::https://github.com/PlatformStackPulse/tf-atom-fms-admin-account-aws.git?ref=v1.1.0"
   context = module.this.context
 }
 ```
@@ -65,7 +65,7 @@ Or explicitly designate a specific account and identity labels:
 
 ```hcl
 module "fms_admin_account" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-fms-admin-account-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-fms-admin-account-aws.git?ref=v1.1.0"
 
   namespace  = "eg"
   stage      = "prod"
